@@ -1,0 +1,48 @@
+.head a{
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+}
+.card img{
+    width:300px;
+    height:300px
+}
+.producs {
+  display: flex;
+ flex-wrap: wrap; 
+ gap: 16px;
+
+}
+.otenka {
+  display: flex;
+  justify-content: space-between;
+
+}
+.card button {
+  color: #ffffff;
+  background-color: black;
+}
+.boner img {
+  width:700px;
+    height:300px
+}
+.boner{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-image: url(https://fons.grizly.club/uploads/posts/2025-06/27/17510078267895.jpg);
+  min-height: 240px;
+  
+}
+.boner h2 {
+  color: rgb(255, 255, 255);
+}
+.btn {
+  background-color: brown;
+  max-width: 300px;
+  border-radius: 5px;
+  color: #ffffff;
+}
