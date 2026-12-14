@@ -24,7 +24,7 @@ function Catolog() {
                     <p>{canst.chec}   руб</p>
                     <p>оценка: {canst.rey}</p>
                     </div>
-                    <button>в КоРзИнУ</button>
+                    <button>в мусорку</button>
                     </div>
             ))}
         </div> 
