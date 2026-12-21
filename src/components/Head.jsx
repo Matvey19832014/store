@@ -11,7 +11,7 @@ function Head() {
             <Link to = '/'>каталог  </Link>
             <Link to = '/Contacts'>контакты  </Link>
             <Link to = '/O_nas'>о нас</Link>
-
+            <Link to = '/Bag'> кококорзина</Link>
 
         </div>
     </div>

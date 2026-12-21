@@ -46,3 +46,9 @@
   border-radius: 5px;
   color: #ffffff;
 }
+.footer {
+  color: rgb(255, 255, 255);
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF7v7D2Ltn-WlEeuBgtPP2UXb5ptzxs_dk1ngQ62Yzhf8kiE2MOCH_rdk&s=10);
+    max-height:100%;
+  margin-top:5px;
+}
