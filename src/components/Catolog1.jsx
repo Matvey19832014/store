@@ -10,7 +10,7 @@ const cant1 = [{id:1,foto:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9G
     {id:8,foto:'https://avatars.mds.yandex.net/i?id=52a1ba4a01dd22230ad5876bb2d0cded10f2efe5-5322694-images-thumbs&n=13',chec: 1500,nazv:"бумага",rey:"5"},
     {id:9,foto:'https://media1.tenor.com/m/r2l6ol9HRqIAAAAC/question-mark-question.gif',chec: "eror404",nazv:"скоро",rey:"??"}
 ]
-function Catolog() {
+function Catolog({AddToCart}) {
 
 
   return (
@@ -27,7 +27,7 @@ function Catolog() {
                     <p>{canst.chec}   руб</p>
                     <p>оценка: {canst.rey}</p>
                     </div>
-                    <button>#вКоРзИнУ</button>
+                    <button onClick={() => AddToCart(canst)}>#вКоРзИнУ</button>
                     </div>
             ))}
         </div> 

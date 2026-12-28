@@ -1,6 +1,7 @@
 import {Link} from 'react-router-dom'
 
-function Head() {
+function Head({count}) {
+
 
 
   return (
@@ -11,7 +12,7 @@ function Head() {
             <Link to = '/'>каталог  </Link>
             <Link to = '/Contacts'>контакты  </Link>
             <Link to = '/O_nas'>о нас</Link>
-            <Link to = '/Bag'> кококорзина</Link>
+            <Link to = '/Bag'> кококорзина({count})</Link>
 
         </div>
     </div>

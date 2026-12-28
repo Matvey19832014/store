@@ -11,15 +11,22 @@ import { useState } from 'react'
 function App() {
 const [cart,setCart] = useState([])
 
+function AddToCart(product) {
+  setCart([...cart, product])
+}
+function delite(index) {
+  setCart(cart.filter((_, i) => i !== index))
+}
+
   return (
     <>
   <BrowserRouter>
-    <Head/>
+    <Head count={cart.length}/>
     <Routes>
-      <Route path='/' element = {<Home/>} />
+      <Route path='/' element = {<Home AddToCart={AddToCart}/>} />
       <Route path='/O_nas' element = {<O_nas/>} />
       <Route path='/contacts' element = {<Contacts/>} />
-      <Route path='/Bag' element = {<Bag/>}/>
+      <Route path='/Bag' element = {<Bag cart={cart} delite={delite}/>}/>
     </Routes>
     <Footer/>
   </BrowserRouter>

@@ -1,11 +1,11 @@
 import Catolog from "../components/Catolog1.jsx"
 
-function Home() {
+function Home({AddToCart}) {
 
 
   return (
     <>
-    <Catolog/>
+    <Catolog AddToCart ={AddToCart}/>
     </>
   )
 }
