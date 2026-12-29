@@ -9,10 +9,10 @@ function Head({count}) {
     <div className="head">
         <Link to='/'  >Рады_вам.ru</Link>
         <div className='nav'>
-            <Link to = '/'>каталог  </Link>
-            <Link to = '/Contacts'>контакты  </Link>
-            <Link to = '/O_nas'>о нас</Link>
-            <Link to = '/Bag'> кококорзина({count})</Link>
+            <Link to = '/'>Каталог</Link>
+            <Link to = '/contacts'>Контакты</Link>
+            <Link to = '/O_nas'>О нас</Link>
+            <Link to = '/Bag'>Корзина ({count})</Link>
 
         </div>
     </div>

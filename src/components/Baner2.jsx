@@ -1,4 +1,4 @@
-import Catolog from "./Catolog1.jsx"
+
 
 function Baner() {
 
@@ -6,8 +6,8 @@ function Baner() {
   return (
     <>
     <div className="boner">
-        <h2>Добро пеналожаловать</h2>
-        <a className="btn" href="#catalog">УзНаЙ бОлЬшЕ</a>
+        <h2>Добро пожаловать!</h2>
+        <a className="btn" href="#catalog">Перейти в каталог</a>
     </div>
     </>
   )

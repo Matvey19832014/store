@@ -1,18 +1,27 @@
 .head a{
-  color: rgb(0, 0, 0);
+  color: var(--text-h);
   text-decoration: none;
+}
+.head, .nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 .head {
   display: flex;
   justify-content: space-between;
 }
+.card, .map iframe { max-width: 100%; }
 .card img{
+    max-width: 100%;
+    object-fit: contain;
     width:300px;
     height:300px
 }
 .producs {
   display: flex;
  flex-wrap: wrap; 
+ justify-content: center;
  gap: 16px;
 
 }
@@ -30,9 +39,11 @@
     height:300px
 }
 .boner{
+  align-items: center;
   display: flex;
   justify-content: center;
   flex-direction: column;
+  background-color: #314768;
   background-image: url(https://fons.grizly.club/uploads/posts/2025-06/27/17510078267895.jpg);
   min-height: 240px;
   
@@ -48,11 +59,15 @@
 }
 .footer {
   color: rgb(255, 255, 255);
+  background-color: #314768;
   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF7v7D2Ltn-WlEeuBgtPP2UXb5ptzxs_dk1ngQ62Yzhf8kiE2MOCH_rdk&s=10);
     max-height:100%;
   margin-top:5px;
 }
+.gig img { width: 72px; height: 72px; object-fit: contain; }
 .gig{
+  align-items: center;
+  flex-wrap: wrap;
   display: flex;
   justify-content: space-between;
 }
