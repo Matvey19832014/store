@@ -6,7 +6,7 @@ function Footer() {
   return (
     <>
     <div className="footer">
-    <p>да это подвал</p>
+    <p>© Рады_вам.ru</p>
     </div>
     
     </>
